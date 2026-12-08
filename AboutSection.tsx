@@ -1,5 +1,5 @@
-import { CAFE_IMAGES } from './cafeData';
-import { ImageWithFallback } from './ImageWithFallback';
+import { CAFE_IMAGES } from '../cafeData';
+import { ImageWithFallback } from '../ImageWithFallback';
 
 const PILLARS = [
   {
